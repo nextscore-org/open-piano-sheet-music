@@ -1,0 +1,21 @@
+# 🎼 Maurice Ravel — Free Interactive Piano Sheet Music & MusicXML (9 Scores)
+
+> Practice **Maurice Ravel** piano sheet music interactively on **[NextScore.org](https://nextscore.org/)** with Do-Re-Mi (Solfège) note labels, 1–5 fingerings, 60fps Waterfall visualizer, Bluetooth BLE-MIDI sync, and free SVG / MIDI / MusicXML downloads.
+
+← [Back to Full Catalog](../README.md) · 🌐 [Browse Interactive Web Version](https://nextscore-org.github.io/open-piano-sheet-music/composers/maurice-ravel.html) · 🎹 [Open NextScore Studio](https://nextscore.org/studio/)
+
+| # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
+|---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
+| 1 | **[À la manière de Borodine](https://nextscore.org/s/884-a-la-maniere-de-borodine.html)** | C major / A minor | 192 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/884-a-la-maniere-de-borodine.html) · [SVG](https://nextscore.org/assets/884.svg) · [MIDI](https://nextscore.org/assets/884.mid) · [MusicXML](https://nextscore.org/assets/884.musicxml) |
+| 2 | **[Maurice Ravel: Jeux d'eau](https://nextscore.org/s/853-maurice-ravel-jeux-d-eau.html)** | C major / A minor | 72 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/853-maurice-ravel-jeux-d-eau.html) · [SVG](https://nextscore.org/assets/853.svg) · [MIDI](https://nextscore.org/assets/853.mid) · [MusicXML](https://nextscore.org/assets/853.musicxml) |
+| 3 | **[Sonatine](https://nextscore.org/s/794-sonatine.html)** | C major / A minor | 68 BPM | 2/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/794-sonatine.html) · [SVG](https://nextscore.org/assets/794.svg) · [MIDI](https://nextscore.org/assets/794.mid) · [MusicXML](https://nextscore.org/assets/794.musicxml) |
+| 4 | **[Maurice Ravel's La Valse](https://nextscore.org/s/776-maurice-ravel-s-la-valse.html)** | C major / A minor | 172 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/776-maurice-ravel-s-la-valse.html) · [SVG](https://nextscore.org/assets/776.svg) · [MIDI](https://nextscore.org/assets/776.mid) · [MusicXML](https://nextscore.org/assets/776.musicxml) |
+| 5 | **[Le tombeau de Couperin](https://nextscore.org/s/772-le-tombeau-de-couperin.html)** | C major / A minor | 138 BPM | 12/16 | `—` | `—` | [🎹 Play](https://nextscore.org/s/772-le-tombeau-de-couperin.html) · [SVG](https://nextscore.org/assets/772.svg) · [MIDI](https://nextscore.org/assets/772.mid) · [MusicXML](https://nextscore.org/assets/772.musicxml) |
+| 6 | **[Le Gibet - No.2 from Gaspard de la Nuit](https://nextscore.org/s/767-le-gibet-no-2-from-gaspard-de-la-nuit.html)** | C major / A minor | 50 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/767-le-gibet-no-2-from-gaspard-de-la-nuit.html) · [SVG](https://nextscore.org/assets/767.svg) · [MIDI](https://nextscore.org/assets/767.mid) · [MusicXML](https://nextscore.org/assets/767.musicxml) |
+| 7 | **[Gaspard de la nuit](https://nextscore.org/s/749-gaspard-de-la-nuit.html)** | C major / A minor | 40 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/749-gaspard-de-la-nuit.html) · [SVG](https://nextscore.org/assets/749.svg) · [MIDI](https://nextscore.org/assets/749.mid) · [MusicXML](https://nextscore.org/assets/749.musicxml) |
+| 8 | **[Ravel Le jardin féerique from Ma mère l'Oye Ballet Suite](https://nextscore.org/s/739-ravel-le-jardin-feerique-from-ma-mere-l-oye-ballet-suite.html)** | C major / A minor | 56 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/739-ravel-le-jardin-feerique-from-ma-mere-l-oye-ballet-suite.html) · [SVG](https://nextscore.org/assets/739.svg) · [MIDI](https://nextscore.org/assets/739.mid) · [MusicXML](https://nextscore.org/assets/739.musicxml) |
+| 9 | **[Maurice Ravel - Pavane pour une infante défunte M. 19](https://nextscore.org/s/709-maurice-ravel-pavane-pour-une-infante-defunte-m-19.html)** | C major / A minor | 57 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/709-maurice-ravel-pavane-pour-une-infante-defunte-m-19.html) · [SVG](https://nextscore.org/assets/709.svg) · [MIDI](https://nextscore.org/assets/709.mid) · [MusicXML](https://nextscore.org/assets/709.musicxml) |
+
+---
+
+Updated 2026-12-07 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**

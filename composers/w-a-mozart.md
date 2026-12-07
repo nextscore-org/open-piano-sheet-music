@@ -46,4 +46,4 @@
 
 ---
 
-Updated 2026-11-30 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-07 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
