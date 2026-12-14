@@ -1,4 +1,4 @@
-# 🎼 George Frideric Handel — Free Interactive Piano Sheet Music & MusicXML (2 Scores)
+# 🎼 George Frideric Handel — Free Interactive Piano Sheet Music & MusicXML (9 Scores)
 
 > Practice **George Frideric Handel** piano sheet music interactively on **[NextScore.org](https://nextscore.org/)** with Do-Re-Mi (Solfège) note labels, 1–5 fingerings, 60fps Waterfall visualizer, Bluetooth BLE-MIDI sync, and free SVG / MIDI / MusicXML downloads.
 
@@ -6,9 +6,16 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[Handel - Passacaille Suite 7 - HWV 432](https://nextscore.org/s/803-handel-passacaille-suite-7-hwv-432.html)** | C major / A minor | 100 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/803-handel-passacaille-suite-7-hwv-432.html) · [SVG](https://nextscore.org/assets/803.svg) · [MIDI](https://nextscore.org/assets/803.mid) · [MusicXML](https://nextscore.org/assets/803.musicxml) |
-| 2 | **[Passacaglia - Handel/Halvorsen](https://nextscore.org/s/726-passacaglia-handel-halvorsen.html)** | C major / A minor | 120 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/726-passacaglia-handel-halvorsen.html) · [SVG](https://nextscore.org/assets/726.svg) · [MIDI](https://nextscore.org/assets/726.mid) · [MusicXML](https://nextscore.org/assets/726.musicxml) |
+| 1 | **[Zarabanda](https://nextscore.org/s/1078-zarabanda.html)** | C major / A minor | 110 BPM | 3/2 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1078-zarabanda.html) · [SVG](https://nextscore.org/assets/1078.svg) · [MIDI](https://nextscore.org/assets/1078.mid) · [MusicXML](https://nextscore.org/assets/1078.musicxml) |
+| 2 | **[Minuet HWV 350](https://nextscore.org/s/1048-minuet-hwv-350.html)** | C major / A minor | 110 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1048-minuet-hwv-350.html) · [SVG](https://nextscore.org/assets/1048.svg) · [MIDI](https://nextscore.org/assets/1048.mid) · [MusicXML](https://nextscore.org/assets/1048.musicxml) |
+| 3 | **[Handel - Fugue No 1 in G minor HMV 605](https://nextscore.org/s/1012-handel-fugue-no-1-in-g-minor-hmv-605.html)** | C major / A minor | 116 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1012-handel-fugue-no-1-in-g-minor-hmv-605.html) · [SVG](https://nextscore.org/assets/1012.svg) · [MIDI](https://nextscore.org/assets/1012.mid) · [MusicXML](https://nextscore.org/assets/1012.musicxml) |
+| 4 | **[Ombra mai fu from Opera serse Largo - G.Handel](https://nextscore.org/s/993-ombra-mai-fu-from-opera-serse-largo-g-handel.html)** | C major / A minor | 52 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/993-ombra-mai-fu-from-opera-serse-largo-g-handel.html) · [SVG](https://nextscore.org/assets/993.svg) · [MIDI](https://nextscore.org/assets/993.mid) · [MusicXML](https://nextscore.org/assets/993.musicxml) |
+| 5 | **[March from Scipio](https://nextscore.org/s/980-march-from-scipio.html)** | C major / A minor | 110 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/980-march-from-scipio.html) · [SVG](https://nextscore.org/assets/980.svg) · [MIDI](https://nextscore.org/assets/980.mid) · [MusicXML](https://nextscore.org/assets/980.musicxml) |
+| 6 | **[Arrival of the Queen of Sheba](https://nextscore.org/s/963-arrival-of-the-queen-of-sheba.html)** | C major / A minor | 120 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/963-arrival-of-the-queen-of-sheba.html) · [SVG](https://nextscore.org/assets/963.svg) · [MIDI](https://nextscore.org/assets/963.mid) · [MusicXML](https://nextscore.org/assets/963.musicxml) |
+| 7 | **[Handel G.F. Menuet HWV 434 4](https://nextscore.org/s/949-handel-g-f-menuet-hwv-434-4.html)** | C major / A minor | 60 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/949-handel-g-f-menuet-hwv-434-4.html) · [SVG](https://nextscore.org/assets/949.svg) · [MIDI](https://nextscore.org/assets/949.mid) · [MusicXML](https://nextscore.org/assets/949.musicxml) |
+| 8 | **[Handel - Passacaille Suite 7 - HWV 432](https://nextscore.org/s/803-handel-passacaille-suite-7-hwv-432.html)** | C major / A minor | 100 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/803-handel-passacaille-suite-7-hwv-432.html) · [SVG](https://nextscore.org/assets/803.svg) · [MIDI](https://nextscore.org/assets/803.mid) · [MusicXML](https://nextscore.org/assets/803.musicxml) |
+| 9 | **[Passacaglia - Handel/Halvorsen](https://nextscore.org/s/726-passacaglia-handel-halvorsen.html)** | C major / A minor | 120 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/726-passacaglia-handel-halvorsen.html) · [SVG](https://nextscore.org/assets/726.svg) · [MIDI](https://nextscore.org/assets/726.mid) · [MusicXML](https://nextscore.org/assets/726.musicxml) |
 
 ---
 
-Updated 2026-12-07 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-14 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**

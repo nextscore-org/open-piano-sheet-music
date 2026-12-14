@@ -1,4 +1,4 @@
-# 🎼 Jean-Philippe Rameau — Free Interactive Piano Sheet Music & MusicXML (1 Scores)
+# 🎼 Jean-Philippe Rameau — Free Interactive Piano Sheet Music & MusicXML (8 Scores)
 
 > Practice **Jean-Philippe Rameau** piano sheet music interactively on **[NextScore.org](https://nextscore.org/)** with Do-Re-Mi (Solfège) note labels, 1–5 fingerings, 60fps Waterfall visualizer, Bluetooth BLE-MIDI sync, and free SVG / MIDI / MusicXML downloads.
 
@@ -6,8 +6,15 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[J.P. Rameau Suite en Sol Les Sauvages](https://nextscore.org/s/821-j-p-rameau-suite-en-sol-les-sauvages.html)** | C major / A minor | 180 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/821-j-p-rameau-suite-en-sol-les-sauvages.html) · [SVG](https://nextscore.org/assets/821.svg) · [MIDI](https://nextscore.org/assets/821.mid) · [MusicXML](https://nextscore.org/assets/821.musicxml) |
+| 1 | **[Renaissance Suite - III Menuet - Leopold Godowsky](https://nextscore.org/s/1133-renaissance-suite-iii-menuet-leopold-godowsky.html)** | C major / A minor | 140 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1133-renaissance-suite-iii-menuet-leopold-godowsky.html) · [SVG](https://nextscore.org/assets/1133.svg) · [MIDI](https://nextscore.org/assets/1133.mid) · [MusicXML](https://nextscore.org/assets/1133.musicxml) |
+| 2 | **[Renaissance Suite - II Rigaudon - Leopold Godowsky](https://nextscore.org/s/1132-renaissance-suite-ii-rigaudon-leopold-godowsky.html)** | C major / A minor | 140 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1132-renaissance-suite-ii-rigaudon-leopold-godowsky.html) · [SVG](https://nextscore.org/assets/1132.svg) · [MIDI](https://nextscore.org/assets/1132.mid) · [MusicXML](https://nextscore.org/assets/1132.musicxml) |
+| 3 | **[Rameau Jean-Philippe Premier Livre de Pièces de Clavecin - 9. Menuet](https://nextscore.org/s/1116-rameau-jean-philippe-premier-livre-de-pieces-de-clavecin-9-menuet.html)** | C major / A minor | 140 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1116-rameau-jean-philippe-premier-livre-de-pieces-de-clavecin-9-menuet.html) · [SVG](https://nextscore.org/assets/1116.svg) · [MIDI](https://nextscore.org/assets/1116.mid) · [MusicXML](https://nextscore.org/assets/1116.musicxml) |
+| 4 | **[Rameau Jean-Philippe Premier Livre de Pièces de Clavecin - 8. Gavotte](https://nextscore.org/s/1062-rameau-jean-philippe-premier-livre-de-pieces-de-clavecin-8-gavotte.html)** | C major / A minor | 170 BPM | 2/2 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1062-rameau-jean-philippe-premier-livre-de-pieces-de-clavecin-8-gavotte.html) · [SVG](https://nextscore.org/assets/1062.svg) · [MIDI](https://nextscore.org/assets/1062.mid) · [MusicXML](https://nextscore.org/assets/1062.musicxml) |
+| 5 | **[Jean-Philippe Rameau: Les Niais de Sologne](https://nextscore.org/s/990-jean-philippe-rameau-les-niais-de-sologne.html)** | C major / A minor | 110 BPM | 2/2 | `—` | `—` | [🎹 Play](https://nextscore.org/s/990-jean-philippe-rameau-les-niais-de-sologne.html) · [SVG](https://nextscore.org/assets/990.svg) · [MIDI](https://nextscore.org/assets/990.mid) · [MusicXML](https://nextscore.org/assets/990.musicxml) |
+| 6 | **[J. Ph. Rameau: Les Sauvages](https://nextscore.org/s/952-j-ph-rameau-les-sauvages.html)** | C major / A minor | 160 BPM | 2/2 | `—` | `—` | [🎹 Play](https://nextscore.org/s/952-j-ph-rameau-les-sauvages.html) · [SVG](https://nextscore.org/assets/952.svg) · [MIDI](https://nextscore.org/assets/952.mid) · [MusicXML](https://nextscore.org/assets/952.musicxml) |
+| 7 | **[J.P. Rameau Suite en Sol Nr 4 La Poule](https://nextscore.org/s/932-j-p-rameau-suite-en-sol-nr-4-la-poule.html)** | C major / A minor | 110 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/932-j-p-rameau-suite-en-sol-nr-4-la-poule.html) · [SVG](https://nextscore.org/assets/932.svg) · [MIDI](https://nextscore.org/assets/932.mid) · [MusicXML](https://nextscore.org/assets/932.musicxml) |
+| 8 | **[J.P. Rameau Suite en Sol Les Sauvages](https://nextscore.org/s/821-j-p-rameau-suite-en-sol-les-sauvages.html)** | C major / A minor | 180 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/821-j-p-rameau-suite-en-sol-les-sauvages.html) · [SVG](https://nextscore.org/assets/821.svg) · [MIDI](https://nextscore.org/assets/821.mid) · [MusicXML](https://nextscore.org/assets/821.musicxml) |
 
 ---
 
-Updated 2026-12-07 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-14 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
