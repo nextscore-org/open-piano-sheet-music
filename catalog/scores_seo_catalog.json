@@ -1,10 +1,599 @@
 {
-  "generatedAt": "2026-12-14T02:00:06.420Z",
+  "generatedAt": "2026-12-21T02:00:13.676Z",
   "source": "https://nextscore.org",
   "pagesUrl": "https://nextscore-org.github.io/open-piano-sheet-music/",
-  "totalScores": 1098,
-  "composersCount": 90,
+  "totalScores": 1128,
+  "composersCount": 89,
   "scores": [
+    {
+      "id": "1209",
+      "numericId": 1209,
+      "title": "Beethoven's 5th Symphony 1st Movement",
+      "composer": "Ludwig van Beethoven",
+      "composerSlug": "ludwig-van-beethoven",
+      "canonicalUrl": "https://nextscore.org/s/1209-beethoven-s-5th-symphony-1st-movement.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 216,
+      "timeSignature": "2/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1209.svg",
+        "midi": "https://nextscore.org/assets/1209.mid",
+        "musicxml": "https://nextscore.org/assets/1209.musicxml"
+      }
+    },
+    {
+      "id": "1208",
+      "numericId": 1208,
+      "title": "Prelude and Fugue 1 - OpenWTC",
+      "composer": "Johann Sebastian Bach",
+      "composerSlug": "johann-sebastian-bach",
+      "canonicalUrl": "https://nextscore.org/s/1208-prelude-and-fugue-1-openwtc.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 88,
+      "timeSignature": "4/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1208.svg",
+        "midi": "https://nextscore.org/assets/1208.mid",
+        "musicxml": "https://nextscore.org/assets/1208.musicxml"
+      }
+    },
+    {
+      "id": "1207",
+      "numericId": 1207,
+      "title": "Swan Lake Op. 20 Act IV No.29",
+      "composer": "Pyotr Ilyich Tchaikovsky",
+      "composerSlug": "pyotr-ilyich-tchaikovsky",
+      "canonicalUrl": "https://nextscore.org/s/1207-swan-lake-op-20-act-iv-no-29.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 76,
+      "timeSignature": "3/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1207.svg",
+        "midi": "https://nextscore.org/assets/1207.mid",
+        "musicxml": "https://nextscore.org/assets/1207.musicxml"
+      }
+    },
+    {
+      "id": "1206",
+      "numericId": 1206,
+      "title": "Rêverie :Debussy",
+      "composer": "Claude Debussy",
+      "composerSlug": "claude-debussy",
+      "canonicalUrl": "https://nextscore.org/s/1206-reverie-debussy.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 110,
+      "timeSignature": "4/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1206.svg",
+        "midi": "https://nextscore.org/assets/1206.mid",
+        "musicxml": "https://nextscore.org/assets/1206.musicxml"
+      }
+    },
+    {
+      "id": "1205",
+      "numericId": 1205,
+      "title": "Frédéric Chopin: Étude in E-flat major Op.10 No.11 Arpeggio",
+      "composer": "Frédéric Chopin",
+      "composerSlug": "frederic-chopin",
+      "canonicalUrl": "https://nextscore.org/s/1205-frederic-chopin-etude-in-e-flat-major-op-10-no-11-arpeggio.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 76,
+      "timeSignature": "3/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1205.svg",
+        "midi": "https://nextscore.org/assets/1205.mid",
+        "musicxml": "https://nextscore.org/assets/1205.musicxml"
+      }
+    },
+    {
+      "id": "1204",
+      "numericId": 1204,
+      "title": "Menuet in G major",
+      "composer": "Johann Sebastian Bach",
+      "composerSlug": "johann-sebastian-bach",
+      "canonicalUrl": "https://nextscore.org/s/1204-menuet-in-g-major.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 120,
+      "timeSignature": "3/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1204.svg",
+        "midi": "https://nextscore.org/assets/1204.mid",
+        "musicxml": "https://nextscore.org/assets/1204.musicxml"
+      }
+    },
+    {
+      "id": "1203",
+      "numericId": 1203,
+      "title": "Czerny - School Of Velocity - Op. 299 No. 3",
+      "composer": "Carl Czerny",
+      "composerSlug": "carl-czerny",
+      "canonicalUrl": "https://nextscore.org/s/1203-czerny-school-of-velocity-op-299-no-3.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 120,
+      "timeSignature": "4/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1203.svg",
+        "midi": "https://nextscore.org/assets/1203.mid",
+        "musicxml": "https://nextscore.org/assets/1203.musicxml"
+      }
+    },
+    {
+      "id": "1202",
+      "numericId": 1202,
+      "title": "Schumann - Album for the Young Op. 68 No. 1 Melody",
+      "composer": "Robert Schumann",
+      "composerSlug": "robert-schumann",
+      "canonicalUrl": "https://nextscore.org/s/1202-schumann-album-for-the-young-op-68-no-1-melody.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 120,
+      "timeSignature": "4/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1202.svg",
+        "midi": "https://nextscore.org/assets/1202.mid",
+        "musicxml": "https://nextscore.org/assets/1202.musicxml"
+      }
+    },
+    {
+      "id": "1201",
+      "numericId": 1201,
+      "title": "Concerto para Piano No. 1",
+      "composer": "Pyotr Ilyich Tchaikovsky",
+      "composerSlug": "pyotr-ilyich-tchaikovsky",
+      "canonicalUrl": "https://nextscore.org/s/1201-concerto-para-piano-no-1.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 80,
+      "timeSignature": "3/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1201.svg",
+        "midi": "https://nextscore.org/assets/1201.mid",
+        "musicxml": "https://nextscore.org/assets/1201.musicxml"
+      }
+    },
+    {
+      "id": "1200",
+      "numericId": 1200,
+      "title": "Bach Johann Sebastian - Praeludium 1 in C Dur - BWV 846",
+      "composer": "Johann Sebastian Bach",
+      "composerSlug": "johann-sebastian-bach",
+      "canonicalUrl": "https://nextscore.org/s/1200-bach-johann-sebastian-praeludium-1-in-c-dur-bwv-846.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 65,
+      "timeSignature": "4/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1200.svg",
+        "midi": "https://nextscore.org/assets/1200.mid",
+        "musicxml": "https://nextscore.org/assets/1200.musicxml"
+      }
+    },
+    {
+      "id": "1199",
+      "numericId": 1199,
+      "title": "Chopin Prelude Op. 28 No. 24",
+      "composer": "Frédéric Chopin",
+      "composerSlug": "frederic-chopin",
+      "canonicalUrl": "https://nextscore.org/s/1199-chopin-prelude-op-28-no-24.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 108,
+      "timeSignature": "6/8",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1199.svg",
+        "midi": "https://nextscore.org/assets/1199.mid",
+        "musicxml": "https://nextscore.org/assets/1199.musicxml"
+      }
+    },
+    {
+      "id": "1196",
+      "numericId": 1196,
+      "title": "Chopin Nocturne in C Minor",
+      "composer": "Frédéric Chopin",
+      "composerSlug": "frederic-chopin",
+      "canonicalUrl": "https://nextscore.org/s/1196-chopin-nocturne-in-c-minor.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 48,
+      "timeSignature": "4/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1196.svg",
+        "midi": "https://nextscore.org/assets/1196.mid",
+        "musicxml": "https://nextscore.org/assets/1196.musicxml"
+      }
+    },
+    {
+      "id": "1195",
+      "numericId": 1195,
+      "title": "Frédéric Chopin: Étude in C-sharp minor Op.10 No.4 Torrent",
+      "composer": "Frédéric Chopin",
+      "composerSlug": "frederic-chopin",
+      "canonicalUrl": "https://nextscore.org/s/1195-frederic-chopin-etude-in-c-sharp-minor-op-10-no-4-torrent.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 187,
+      "timeSignature": "4/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1195.svg",
+        "midi": "https://nextscore.org/assets/1195.mid",
+        "musicxml": "https://nextscore.org/assets/1195.musicxml"
+      }
+    },
+    {
+      "id": "1194",
+      "numericId": 1194,
+      "title": "Little Prelude Number 2 in C Minor - BWV 934",
+      "composer": "Johann Sebastian Bach",
+      "composerSlug": "johann-sebastian-bach",
+      "canonicalUrl": "https://nextscore.org/s/1194-little-prelude-number-2-in-c-minor-bwv-934.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 144,
+      "timeSignature": "3/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1194.svg",
+        "midi": "https://nextscore.org/assets/1194.mid",
+        "musicxml": "https://nextscore.org/assets/1194.musicxml"
+      }
+    },
+    {
+      "id": "1193",
+      "numericId": 1193,
+      "title": "Nocturne No.20 in C-Sharp minor B.49",
+      "composer": "Frédéric Chopin",
+      "composerSlug": "frederic-chopin",
+      "canonicalUrl": "https://nextscore.org/s/1193-nocturne-no-20-in-c-sharp-minor-b-49.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 50,
+      "timeSignature": "4/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1193.svg",
+        "midi": "https://nextscore.org/assets/1193.mid",
+        "musicxml": "https://nextscore.org/assets/1193.musicxml"
+      }
+    },
+    {
+      "id": "1192",
+      "numericId": 1192,
+      "title": "Frédéric Chopin: Nocturne in B-flat minor Op.9 No.1",
+      "composer": "Frédéric Chopin",
+      "composerSlug": "frederic-chopin",
+      "canonicalUrl": "https://nextscore.org/s/1192-frederic-chopin-nocturne-in-b-flat-minor-op-9-no-1.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 116,
+      "timeSignature": "6/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1192.svg",
+        "midi": "https://nextscore.org/assets/1192.mid",
+        "musicxml": "https://nextscore.org/assets/1192.musicxml"
+      }
+    },
+    {
+      "id": "1191",
+      "numericId": 1191,
+      "title": "Chopin's Ballade No. 1 in G minor",
+      "composer": "Frédéric Chopin",
+      "composerSlug": "frederic-chopin",
+      "canonicalUrl": "https://nextscore.org/s/1191-chopin-s-ballade-no-1-in-g-minor.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 60,
+      "timeSignature": "4/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1191.svg",
+        "midi": "https://nextscore.org/assets/1191.mid",
+        "musicxml": "https://nextscore.org/assets/1191.musicxml"
+      }
+    },
+    {
+      "id": "1190",
+      "numericId": 1190,
+      "title": "Schumann Carnaval - No. 12 Chopin",
+      "composer": "Robert Schumann",
+      "composerSlug": "robert-schumann",
+      "canonicalUrl": "https://nextscore.org/s/1190-schumann-carnaval-no-12-chopin.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 152,
+      "timeSignature": "6/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1190.svg",
+        "midi": "https://nextscore.org/assets/1190.mid",
+        "musicxml": "https://nextscore.org/assets/1190.musicxml"
+      }
+    },
+    {
+      "id": "1189",
+      "numericId": 1189,
+      "title": "Wagner Ride of the Valkyries",
+      "composer": "Richard Wagner",
+      "composerSlug": "richard-wagner",
+      "canonicalUrl": "https://nextscore.org/s/1189-wagner-ride-of-the-valkyries.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 138,
+      "timeSignature": "9/8",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1189.svg",
+        "midi": "https://nextscore.org/assets/1189.mid",
+        "musicxml": "https://nextscore.org/assets/1189.musicxml"
+      }
+    },
+    {
+      "id": "1188",
+      "numericId": 1188,
+      "title": "Frédéric Chopin: Nocturne in C minor Op.48 No.1",
+      "composer": "Frédéric Chopin",
+      "composerSlug": "frederic-chopin",
+      "canonicalUrl": "https://nextscore.org/s/1188-frederic-chopin-nocturne-in-c-minor-op-48-no-1.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 55,
+      "timeSignature": "4/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1188.svg",
+        "midi": "https://nextscore.org/assets/1188.mid",
+        "musicxml": "https://nextscore.org/assets/1188.musicxml"
+      }
+    },
+    {
+      "id": "1187",
+      "numericId": 1187,
+      "title": "Italian Polka",
+      "composer": "Sergei Rachmaninoff",
+      "composerSlug": "sergei-rachmaninoff",
+      "canonicalUrl": "https://nextscore.org/s/1187-italian-polka.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 72,
+      "timeSignature": "2/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1187.svg",
+        "midi": "https://nextscore.org/assets/1187.mid",
+        "musicxml": "https://nextscore.org/assets/1187.musicxml"
+      }
+    },
+    {
+      "id": "1186",
+      "numericId": 1186,
+      "title": "Waltz Op.64 No.1 Valse Du Petit Chien Minute Waltz",
+      "composer": "Frédéric Chopin",
+      "composerSlug": "frederic-chopin",
+      "canonicalUrl": "https://nextscore.org/s/1186-waltz-op-64-no-1-valse-du-petit-chien-minute-waltz.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 252,
+      "timeSignature": "3/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1186.svg",
+        "midi": "https://nextscore.org/assets/1186.mid",
+        "musicxml": "https://nextscore.org/assets/1186.musicxml"
+      }
+    },
+    {
+      "id": "1185",
+      "numericId": 1185,
+      "title": "Piano Sonatina in C major Op 20 No 1 by Friedrich Kuhlau",
+      "composer": "Friedrich Kuhlau",
+      "composerSlug": "friedrich-kuhlau",
+      "canonicalUrl": "https://nextscore.org/s/1185-piano-sonatina-in-c-major-op-20-no-1-by-friedrich-kuhlau.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 132,
+      "timeSignature": "4/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1185.svg",
+        "midi": "https://nextscore.org/assets/1185.mid",
+        "musicxml": "https://nextscore.org/assets/1185.musicxml"
+      }
+    },
+    {
+      "id": "1184",
+      "numericId": 1184,
+      "title": "Waltz in C Minor Op 64 No 2",
+      "composer": "Frédéric Chopin",
+      "composerSlug": "frederic-chopin",
+      "canonicalUrl": "https://nextscore.org/s/1184-waltz-in-c-minor-op-64-no-2.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 110,
+      "timeSignature": "3/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1184.svg",
+        "midi": "https://nextscore.org/assets/1184.mid",
+        "musicxml": "https://nextscore.org/assets/1184.musicxml"
+      }
+    },
+    {
+      "id": "1183",
+      "numericId": 1183,
+      "title": "Frédéric Chopin: Étude in E minor Op.25 No.5 Wrong Note",
+      "composer": "Frédéric Chopin",
+      "composerSlug": "frederic-chopin",
+      "canonicalUrl": "https://nextscore.org/s/1183-frederic-chopin-etude-in-e-minor-op-25-no-5-wrong-note.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 172,
+      "timeSignature": "3/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1183.svg",
+        "midi": "https://nextscore.org/assets/1183.mid",
+        "musicxml": "https://nextscore.org/assets/1183.musicxml"
+      }
+    },
+    {
+      "id": "1182",
+      "numericId": 1182,
+      "title": "Bach Fugue in G Minor BWV 578",
+      "composer": "Johann Sebastian Bach",
+      "composerSlug": "johann-sebastian-bach",
+      "canonicalUrl": "https://nextscore.org/s/1182-bach-fugue-in-g-minor-bwv-578.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 92,
+      "timeSignature": "4/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1182.svg",
+        "midi": "https://nextscore.org/assets/1182.mid",
+        "musicxml": "https://nextscore.org/assets/1182.musicxml"
+      }
+    },
+    {
+      "id": "1181",
+      "numericId": 1181,
+      "title": "Debussy Rêverie",
+      "composer": "Claude Debussy",
+      "composerSlug": "claude-debussy",
+      "canonicalUrl": "https://nextscore.org/s/1181-debussy-reverie.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 76,
+      "timeSignature": "4/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1181.svg",
+        "midi": "https://nextscore.org/assets/1181.mid",
+        "musicxml": "https://nextscore.org/assets/1181.musicxml"
+      }
+    },
+    {
+      "id": "1179",
+      "numericId": 1179,
+      "title": "Nocturne Op 9 No 2",
+      "composer": "Frédéric Chopin",
+      "composerSlug": "frederic-chopin",
+      "canonicalUrl": "https://nextscore.org/s/1179-nocturne-op-9-no-2.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 120,
+      "timeSignature": "3/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1179.svg",
+        "midi": "https://nextscore.org/assets/1179.mid",
+        "musicxml": "https://nextscore.org/assets/1179.musicxml"
+      }
+    },
+    {
+      "id": "1178",
+      "numericId": 1178,
+      "title": "Prelude in C minor - BWV 999",
+      "composer": "Johann Sebastian Bach",
+      "composerSlug": "johann-sebastian-bach",
+      "canonicalUrl": "https://nextscore.org/s/1178-prelude-in-c-minor-bwv-999.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 120,
+      "timeSignature": "3/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1178.svg",
+        "midi": "https://nextscore.org/assets/1178.mid",
+        "musicxml": "https://nextscore.org/assets/1178.musicxml"
+      }
+    },
+    {
+      "id": "1177",
+      "numericId": 1177,
+      "title": "Mozart - Piano Sonata No. 16 - Allegro",
+      "composer": "Wolfgang Amadeus Mozart",
+      "composerSlug": "wolfgang-amadeus-mozart",
+      "canonicalUrl": "https://nextscore.org/s/1177-mozart-piano-sonata-no-16-allegro.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 132,
+      "timeSignature": "4/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1177.svg",
+        "midi": "https://nextscore.org/assets/1177.mid",
+        "musicxml": "https://nextscore.org/assets/1177.musicxml"
+      }
+    },
+    {
+      "id": "1176",
+      "numericId": 1176,
+      "title": "Chopin - Ballade no. 1 in G minor Op. 23",
+      "composer": "Frédéric Chopin",
+      "composerSlug": "frederic-chopin",
+      "canonicalUrl": "https://nextscore.org/s/1176-chopin-ballade-no-1-in-g-minor-op-23.html",
+      "keyEn": "C major / A minor",
+      "keyVi": "Đô trưởng / La thứ (C / Am)",
+      "tempo": 120,
+      "timeSignature": "4/4",
+      "openingSolfegeVi": "",
+      "openingLetters": "",
+      "assets": {
+        "svg": "https://nextscore.org/assets/1176.svg",
+        "midi": "https://nextscore.org/assets/1176.mid",
+        "musicxml": "https://nextscore.org/assets/1176.musicxml"
+      }
+    },
     {
       "id": "1175",
       "numericId": 1175,
@@ -20789,24 +21378,6 @@
         "svg": "https://nextscore.org/assets/6.svg",
         "midi": "https://nextscore.org/assets/6.mid",
         "musicxml": "https://nextscore.org/assets/6.musicxml"
-      }
-    },
-    {
-      "id": "score-claire-de-lune",
-      "title": "Claire de Lune",
-      "composer": "Debussy",
-      "composerSlug": "debussy",
-      "canonicalUrl": "https://nextscore.org/s/ns-claire-claire-de-lune.html",
-      "keyEn": "Db major / Bb minor",
-      "keyVi": "Rê giáng trưởng / Si giáng thứ (Db / Bbm)",
-      "tempo": 50,
-      "timeSignature": "9/8",
-      "openingSolfegeVi": "",
-      "openingLetters": "",
-      "assets": {
-        "svg": "https://nextscore.org/assets/ns-claire.svg",
-        "midi": "https://nextscore.org/assets/ns-claire.mid",
-        "musicxml": "https://nextscore.org/assets/ns-claire.musicxml"
       }
     },
     {
