@@ -6,8 +6,8 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[Prelude op.11 no. 1](https://nextscore.org/s/866-prelude-op-11-no-1.html)** | C major / A minor | 70 BPM | 2/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/866-prelude-op-11-no-1.html) · [SVG](https://nextscore.org/assets/866.svg) · [MIDI](https://nextscore.org/assets/866.mid) · [MusicXML](https://nextscore.org/assets/866.musicxml) |
+| 1 | **[Prelude op.11 no. 1](https://nextscore.org/s/866-prelude-op-11-no-1.html)** | D major / B minor | 70 BPM | 2/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/866-prelude-op-11-no-1.html) · [SVG](https://nextscore.org/assets/866.svg) · [MIDI](https://nextscore.org/assets/866.mid) · [MusicXML](https://nextscore.org/assets/866.musicxml) |
 
 ---
 
-Updated 2026-12-21 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-27 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**

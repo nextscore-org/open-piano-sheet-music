@@ -6,9 +6,9 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[Passionate impromptu Mussorgsky](https://nextscore.org/s/1140-passionate-impromptu-mussorgsky.html)** | C major / A minor | 94 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1140-passionate-impromptu-mussorgsky.html) · [SVG](https://nextscore.org/assets/1140.svg) · [MIDI](https://nextscore.org/assets/1140.mid) · [MusicXML](https://nextscore.org/assets/1140.musicxml) |
-| 2 | **[Memories of childhood](https://nextscore.org/s/1138-memories-of-childhood.html)** | C major / A minor | 170 BPM | 3/8 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1138-memories-of-childhood.html) · [SVG](https://nextscore.org/assets/1138.svg) · [MIDI](https://nextscore.org/assets/1138.mid) · [MusicXML](https://nextscore.org/assets/1138.musicxml) |
+| 1 | **[Passionate impromptu Mussorgsky](https://nextscore.org/s/1140-passionate-impromptu-mussorgsky.html)** | F# major / D# minor | 94 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1140-passionate-impromptu-mussorgsky.html) · [SVG](https://nextscore.org/assets/1140.svg) · [MIDI](https://nextscore.org/assets/1140.mid) · [MusicXML](https://nextscore.org/assets/1140.musicxml) |
+| 2 | **[Memories of childhood](https://nextscore.org/s/1138-memories-of-childhood.html)** | D major / B minor | 170 BPM | 3/8 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1138-memories-of-childhood.html) · [SVG](https://nextscore.org/assets/1138.svg) · [MIDI](https://nextscore.org/assets/1138.mid) · [MusicXML](https://nextscore.org/assets/1138.musicxml) |
 
 ---
 
-Updated 2026-12-21 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-27 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**

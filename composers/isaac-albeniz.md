@@ -6,10 +6,10 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[Fête-dieu aÌ Séville from Iberia by Albéniz](https://nextscore.org/s/1085-fete-dieu-ai-seville-from-iberia-by-albeniz.html)** | C major / A minor | 128 BPM | 2/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1085-fete-dieu-ai-seville-from-iberia-by-albeniz.html) · [SVG](https://nextscore.org/assets/1085.svg) · [MIDI](https://nextscore.org/assets/1085.mid) · [MusicXML](https://nextscore.org/assets/1085.musicxml) |
-| 2 | **[Lavapies from Iberia by Albéniz](https://nextscore.org/s/1047-lavapies-from-iberia-by-albeniz.html)** | C major / A minor | 96 BPM | 2/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1047-lavapies-from-iberia-by-albeniz.html) · [SVG](https://nextscore.org/assets/1047.svg) · [MIDI](https://nextscore.org/assets/1047.mid) · [MusicXML](https://nextscore.org/assets/1047.musicxml) |
-| 3 | **[Rondeña from Iberia by Albéniz](https://nextscore.org/s/1032-rondena-from-iberia-by-albeniz.html)** | C major / A minor | 174 BPM | 6/8 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1032-rondena-from-iberia-by-albeniz.html) · [SVG](https://nextscore.org/assets/1032.svg) · [MIDI](https://nextscore.org/assets/1032.mid) · [MusicXML](https://nextscore.org/assets/1032.musicxml) |
+| 1 | **[Fête-dieu aÌ Séville from Iberia by Albéniz](https://nextscore.org/s/1085-fete-dieu-ai-seville-from-iberia-by-albeniz.html)** | A major / F# minor | 128 BPM | 2/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1085-fete-dieu-ai-seville-from-iberia-by-albeniz.html) · [SVG](https://nextscore.org/assets/1085.svg) · [MIDI](https://nextscore.org/assets/1085.mid) · [MusicXML](https://nextscore.org/assets/1085.musicxml) |
+| 2 | **[Lavapies from Iberia by Albéniz](https://nextscore.org/s/1047-lavapies-from-iberia-by-albeniz.html)** | Db major / Bb minor | 96 BPM | 2/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1047-lavapies-from-iberia-by-albeniz.html) · [SVG](https://nextscore.org/assets/1047.svg) · [MIDI](https://nextscore.org/assets/1047.mid) · [MusicXML](https://nextscore.org/assets/1047.musicxml) |
+| 3 | **[Rondeña from Iberia by Albéniz](https://nextscore.org/s/1032-rondena-from-iberia-by-albeniz.html)** | D major / B minor | 174 BPM | 6/8 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1032-rondena-from-iberia-by-albeniz.html) · [SVG](https://nextscore.org/assets/1032.svg) · [MIDI](https://nextscore.org/assets/1032.mid) · [MusicXML](https://nextscore.org/assets/1032.musicxml) |
 
 ---
 
-Updated 2026-12-21 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-27 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**

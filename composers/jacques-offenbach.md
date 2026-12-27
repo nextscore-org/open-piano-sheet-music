@@ -6,8 +6,8 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[Cancan](https://nextscore.org/s/731-cancan.html)** | C major / A minor | 160 BPM | 1/2 | `—` | `—` | [🎹 Play](https://nextscore.org/s/731-cancan.html) · [SVG](https://nextscore.org/assets/731.svg) · [MIDI](https://nextscore.org/assets/731.mid) · [MusicXML](https://nextscore.org/assets/731.musicxml) |
+| 1 | **[Cancan](https://nextscore.org/s/731-cancan.html)** | D major / B minor | 160 BPM | 1/2 | `—` | `—` | [🎹 Play](https://nextscore.org/s/731-cancan.html) · [SVG](https://nextscore.org/assets/731.svg) · [MIDI](https://nextscore.org/assets/731.mid) · [MusicXML](https://nextscore.org/assets/731.musicxml) |
 
 ---
 
-Updated 2026-12-21 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-27 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**

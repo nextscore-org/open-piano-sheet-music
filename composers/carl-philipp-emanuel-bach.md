@@ -6,8 +6,8 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[Solfeggietto in C minor](https://nextscore.org/s/962-solfeggietto-in-c-minor.html)** | C major / A minor | 130 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/962-solfeggietto-in-c-minor.html) · [SVG](https://nextscore.org/assets/962.svg) · [MIDI](https://nextscore.org/assets/962.mid) · [MusicXML](https://nextscore.org/assets/962.musicxml) |
+| 1 | **[Solfeggietto in C minor](https://nextscore.org/s/962-solfeggietto-in-c-minor.html)** | Eb major / C minor | 130 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/962-solfeggietto-in-c-minor.html) · [SVG](https://nextscore.org/assets/962.svg) · [MIDI](https://nextscore.org/assets/962.mid) · [MusicXML](https://nextscore.org/assets/962.musicxml) |
 
 ---
 
-Updated 2026-12-21 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-27 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**

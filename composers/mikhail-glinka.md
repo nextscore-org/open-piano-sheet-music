@@ -6,10 +6,10 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[The Patriotic Song](https://nextscore.org/s/1036-the-patriotic-song.html)** | C major / A minor | 120 BPM | 2/2 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1036-the-patriotic-song.html) · [SVG](https://nextscore.org/assets/1036.svg) · [MIDI](https://nextscore.org/assets/1036.mid) · [MusicXML](https://nextscore.org/assets/1036.musicxml) |
-| 2 | **[Variation on The Nightingale Glinka](https://nextscore.org/s/813-variation-on-the-nightingale-glinka.html)** | C major / A minor | 120 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/813-variation-on-the-nightingale-glinka.html) · [SVG](https://nextscore.org/assets/813.svg) · [MIDI](https://nextscore.org/assets/813.mid) · [MusicXML](https://nextscore.org/assets/813.musicxml) |
-| 3 | **[Mikhail Glinka/Mily Balakirev: The Lark](https://nextscore.org/s/756-mikhail-glinka-mily-balakirev-the-lark.html)** | C major / A minor | 68 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/756-mikhail-glinka-mily-balakirev-the-lark.html) · [SVG](https://nextscore.org/assets/756.svg) · [MIDI](https://nextscore.org/assets/756.mid) · [MusicXML](https://nextscore.org/assets/756.musicxml) |
+| 1 | **[The Patriotic Song](https://nextscore.org/s/1036-the-patriotic-song.html)** | G major / E minor | 120 BPM | 2/2 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1036-the-patriotic-song.html) · [SVG](https://nextscore.org/assets/1036.svg) · [MIDI](https://nextscore.org/assets/1036.mid) · [MusicXML](https://nextscore.org/assets/1036.musicxml) |
+| 2 | **[Variation on The Nightingale Glinka](https://nextscore.org/s/813-variation-on-the-nightingale-glinka.html)** | G major / E minor | 120 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/813-variation-on-the-nightingale-glinka.html) · [SVG](https://nextscore.org/assets/813.svg) · [MIDI](https://nextscore.org/assets/813.mid) · [MusicXML](https://nextscore.org/assets/813.musicxml) |
+| 3 | **[Mikhail Glinka/Mily Balakirev: The Lark](https://nextscore.org/s/756-mikhail-glinka-mily-balakirev-the-lark.html)** | Db major / Bb minor | 68 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/756-mikhail-glinka-mily-balakirev-the-lark.html) · [SVG](https://nextscore.org/assets/756.svg) · [MIDI](https://nextscore.org/assets/756.mid) · [MusicXML](https://nextscore.org/assets/756.musicxml) |
 
 ---
 
-Updated 2026-12-21 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-27 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**

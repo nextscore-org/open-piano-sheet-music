@@ -6,9 +6,9 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[Balakirev Toccata in C Sharp Minor](https://nextscore.org/s/978-balakirev-toccata-in-c-sharp-minor.html)** | C major / A minor | 100 BPM | 2/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/978-balakirev-toccata-in-c-sharp-minor.html) · [SVG](https://nextscore.org/assets/978.svg) · [MIDI](https://nextscore.org/assets/978.mid) · [MusicXML](https://nextscore.org/assets/978.musicxml) |
-| 2 | **[Islamey: An Oriental Fantasy by Mily Balakirev](https://nextscore.org/s/777-islamey-an-oriental-fantasy-by-mily-balakirev.html)** | C major / A minor | 134 BPM | 12/16 | `—` | `—` | [🎹 Play](https://nextscore.org/s/777-islamey-an-oriental-fantasy-by-mily-balakirev.html) · [SVG](https://nextscore.org/assets/777.svg) · [MIDI](https://nextscore.org/assets/777.mid) · [MusicXML](https://nextscore.org/assets/777.musicxml) |
+| 1 | **[Balakirev Toccata in C Sharp Minor](https://nextscore.org/s/978-balakirev-toccata-in-c-sharp-minor.html)** | E major / C# minor | 100 BPM | 2/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/978-balakirev-toccata-in-c-sharp-minor.html) · [SVG](https://nextscore.org/assets/978.svg) · [MIDI](https://nextscore.org/assets/978.mid) · [MusicXML](https://nextscore.org/assets/978.musicxml) |
+| 2 | **[Islamey: An Oriental Fantasy by Mily Balakirev](https://nextscore.org/s/777-islamey-an-oriental-fantasy-by-mily-balakirev.html)** | Db major / Bb minor | 134 BPM | 12/16 | `—` | `—` | [🎹 Play](https://nextscore.org/s/777-islamey-an-oriental-fantasy-by-mily-balakirev.html) · [SVG](https://nextscore.org/assets/777.svg) · [MIDI](https://nextscore.org/assets/777.mid) · [MusicXML](https://nextscore.org/assets/777.musicxml) |
 
 ---
 
-Updated 2026-12-21 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-27 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**

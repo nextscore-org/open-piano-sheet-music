@@ -6,8 +6,8 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[F. Couperin: Les Tambourins](https://nextscore.org/s/1111-f-couperin-les-tambourins.html)** | C major / A minor | 120 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1111-f-couperin-les-tambourins.html) · [SVG](https://nextscore.org/assets/1111.svg) · [MIDI](https://nextscore.org/assets/1111.mid) · [MusicXML](https://nextscore.org/assets/1111.musicxml) |
+| 1 | **[F. Couperin: Les Tambourins](https://nextscore.org/s/1111-f-couperin-les-tambourins.html)** | G major / E minor | 120 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1111-f-couperin-les-tambourins.html) · [SVG](https://nextscore.org/assets/1111.svg) · [MIDI](https://nextscore.org/assets/1111.mid) · [MusicXML](https://nextscore.org/assets/1111.musicxml) |
 
 ---
 
-Updated 2026-12-21 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-27 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**

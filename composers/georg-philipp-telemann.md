@@ -6,8 +6,8 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[Georg Philipp Telemann - Fantaisie 8 - Vite - TWV 33](https://nextscore.org/s/1154-georg-philipp-telemann-fantaisie-8-vite-twv-33.html)** | C major / A minor | 120 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1154-georg-philipp-telemann-fantaisie-8-vite-twv-33.html) · [SVG](https://nextscore.org/assets/1154.svg) · [MIDI](https://nextscore.org/assets/1154.mid) · [MusicXML](https://nextscore.org/assets/1154.musicxml) |
+| 1 | **[Georg Philipp Telemann - Fantaisie 8 - Vite - TWV 33](https://nextscore.org/s/1154-georg-philipp-telemann-fantaisie-8-vite-twv-33.html)** | A major / F# minor | 120 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1154-georg-philipp-telemann-fantaisie-8-vite-twv-33.html) · [SVG](https://nextscore.org/assets/1154.svg) · [MIDI](https://nextscore.org/assets/1154.mid) · [MusicXML](https://nextscore.org/assets/1154.musicxml) |
 
 ---
 
-Updated 2026-12-21 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-27 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**

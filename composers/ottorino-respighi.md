@@ -6,8 +6,8 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[Three Preludes on Gregorian Melodies](https://nextscore.org/s/995-three-preludes-on-gregorian-melodies.html)** | C major / A minor | 50 BPM | 5/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/995-three-preludes-on-gregorian-melodies.html) · [SVG](https://nextscore.org/assets/995.svg) · [MIDI](https://nextscore.org/assets/995.mid) · [MusicXML](https://nextscore.org/assets/995.musicxml) |
+| 1 | **[Three Preludes on Gregorian Melodies](https://nextscore.org/s/995-three-preludes-on-gregorian-melodies.html)** | B major / G# minor | 50 BPM | 5/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/995-three-preludes-on-gregorian-melodies.html) · [SVG](https://nextscore.org/assets/995.svg) · [MIDI](https://nextscore.org/assets/995.mid) · [MusicXML](https://nextscore.org/assets/995.musicxml) |
 
 ---
 
-Updated 2026-12-21 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-27 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**

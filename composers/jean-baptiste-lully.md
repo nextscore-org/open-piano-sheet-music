@@ -6,9 +6,9 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[Minuet](https://nextscore.org/s/1174-minuet.html)** | C major / A minor | 120 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1174-minuet.html) · [SVG](https://nextscore.org/assets/1174.svg) · [MIDI](https://nextscore.org/assets/1174.mid) · [MusicXML](https://nextscore.org/assets/1174.musicxml) |
-| 2 | **[Chaconne des Scaramouches J.B Lully](https://nextscore.org/s/1108-chaconne-des-scaramouches-j-b-lully.html)** | C major / A minor | 120 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1108-chaconne-des-scaramouches-j-b-lully.html) · [SVG](https://nextscore.org/assets/1108.svg) · [MIDI](https://nextscore.org/assets/1108.mid) · [MusicXML](https://nextscore.org/assets/1108.musicxml) |
+| 1 | **[Minuet](https://nextscore.org/s/1174-minuet.html)** | F major / D minor | 120 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1174-minuet.html) · [SVG](https://nextscore.org/assets/1174.svg) · [MIDI](https://nextscore.org/assets/1174.mid) · [MusicXML](https://nextscore.org/assets/1174.musicxml) |
+| 2 | **[Chaconne des Scaramouches J.B Lully](https://nextscore.org/s/1108-chaconne-des-scaramouches-j-b-lully.html)** | G major / E minor | 120 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1108-chaconne-des-scaramouches-j-b-lully.html) · [SVG](https://nextscore.org/assets/1108.svg) · [MIDI](https://nextscore.org/assets/1108.mid) · [MusicXML](https://nextscore.org/assets/1108.musicxml) |
 
 ---
 
-Updated 2026-12-21 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-27 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**

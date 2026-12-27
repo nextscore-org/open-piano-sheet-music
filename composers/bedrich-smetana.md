@@ -6,8 +6,8 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[The Moldau](https://nextscore.org/s/773-the-moldau.html)** | C major / A minor | 92 BPM | 6/8 | `—` | `—` | [🎹 Play](https://nextscore.org/s/773-the-moldau.html) · [SVG](https://nextscore.org/assets/773.svg) · [MIDI](https://nextscore.org/assets/773.mid) · [MusicXML](https://nextscore.org/assets/773.musicxml) |
+| 1 | **[The Moldau](https://nextscore.org/s/773-the-moldau.html)** | G major / E minor | 92 BPM | 6/8 | `—` | `—` | [🎹 Play](https://nextscore.org/s/773-the-moldau.html) · [SVG](https://nextscore.org/assets/773.svg) · [MIDI](https://nextscore.org/assets/773.mid) · [MusicXML](https://nextscore.org/assets/773.musicxml) |
 
 ---
 
-Updated 2026-12-21 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-27 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**

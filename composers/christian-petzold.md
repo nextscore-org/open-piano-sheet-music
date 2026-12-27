@@ -6,8 +6,8 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[Minuet BWV 115](https://nextscore.org/s/1063-minuet-bwv-115.html)** | C major / A minor | 110 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1063-minuet-bwv-115.html) · [SVG](https://nextscore.org/assets/1063.svg) · [MIDI](https://nextscore.org/assets/1063.mid) · [MusicXML](https://nextscore.org/assets/1063.musicxml) |
+| 1 | **[Minuet BWV 115](https://nextscore.org/s/1063-minuet-bwv-115.html)** | Bb major / G minor | 110 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1063-minuet-bwv-115.html) · [SVG](https://nextscore.org/assets/1063.svg) · [MIDI](https://nextscore.org/assets/1063.mid) · [MusicXML](https://nextscore.org/assets/1063.musicxml) |
 
 ---
 
-Updated 2026-12-21 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-27 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**

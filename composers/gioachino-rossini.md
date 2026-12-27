@@ -6,10 +6,10 @@
 
 | # | Title | Key | Tempo | Time | Opening Notes (Đô-Rê-Mi) | Letter Notes (A-B-C) | Play & Download |
 |---|-------|-----|-------|------|--------------------------|----------------------|-----------------|
-| 1 | **[William Tell Overture](https://nextscore.org/s/1167-william-tell-overture.html)** | C major / A minor | 160 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1167-william-tell-overture.html) · [SVG](https://nextscore.org/assets/1167.svg) · [MIDI](https://nextscore.org/assets/1167.mid) · [MusicXML](https://nextscore.org/assets/1167.musicxml) |
-| 2 | **[Rossini - UNA VOCE.](https://nextscore.org/s/1137-rossini-una-voce.html)** | C major / A minor | 120 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1137-rossini-una-voce.html) · [SVG](https://nextscore.org/assets/1137.svg) · [MIDI](https://nextscore.org/assets/1137.mid) · [MusicXML](https://nextscore.org/assets/1137.musicxml) |
-| 3 | **[The Barber of Seville Il barbiere di Siviglia ossia L'inutile precauzione](https://nextscore.org/s/889-the-barber-of-seville-il-barbiere-di-siviglia-ossia-l-inutile-precauzione.html)** | C major / A minor | 120 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/889-the-barber-of-seville-il-barbiere-di-siviglia-ossia-l-inutile-precauzione.html) · [SVG](https://nextscore.org/assets/889.svg) · [MIDI](https://nextscore.org/assets/889.mid) · [MusicXML](https://nextscore.org/assets/889.musicxml) |
+| 1 | **[William Tell Overture](https://nextscore.org/s/1167-william-tell-overture.html)** | E major / C# minor | 160 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1167-william-tell-overture.html) · [SVG](https://nextscore.org/assets/1167.svg) · [MIDI](https://nextscore.org/assets/1167.mid) · [MusicXML](https://nextscore.org/assets/1167.musicxml) |
+| 2 | **[Rossini - UNA VOCE.](https://nextscore.org/s/1137-rossini-una-voce.html)** | G major / E minor | 120 BPM | 3/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/1137-rossini-una-voce.html) · [SVG](https://nextscore.org/assets/1137.svg) · [MIDI](https://nextscore.org/assets/1137.mid) · [MusicXML](https://nextscore.org/assets/1137.musicxml) |
+| 3 | **[The Barber of Seville Il barbiere di Siviglia ossia L'inutile precauzione](https://nextscore.org/s/889-the-barber-of-seville-il-barbiere-di-siviglia-ossia-l-inutile-precauzione.html)** | G major / E minor | 120 BPM | 4/4 | `—` | `—` | [🎹 Play](https://nextscore.org/s/889-the-barber-of-seville-il-barbiere-di-siviglia-ossia-l-inutile-precauzione.html) · [SVG](https://nextscore.org/assets/889.svg) · [MIDI](https://nextscore.org/assets/889.mid) · [MusicXML](https://nextscore.org/assets/889.musicxml) |
 
 ---
 
-Updated 2026-12-21 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
+Updated 2026-12-27 · Powered by **[NextScore Studio (https://nextscore.org)](https://nextscore.org/)**
